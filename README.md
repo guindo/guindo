@@ -45,7 +45,7 @@ Gained practical experience in software development, working with Ruby On Rails,
 ## 🎓Education
 - **PhD in Information Technology in Agriculture**<br>
   Zhejiang University, Hangzhou
-- **Master's Degree in Advanced Manufacturing and Information Technology**<br>
+- **Master's Degree of Engineering in Advanced Manufacturing and Information Technology**<br>
   Zhejiang University of Science and Technology, Hangzhou
 - **Bachelor's Degree in Computer Science**<br>
   University Cheikh Anta Diop (Dakar University), Dakar
